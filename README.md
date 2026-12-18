@@ -9,3 +9,11 @@ Students often sign up for university seminars, workshops, and campus activities
 * Send automatic confirmation messages and event reminders to registered students.
 * Track available seats and attendance lists in real time for organizers.
 * Store event schedules, guidelines, and updates in one accessible cloud space.
+## Target Users
+* University students who want to join academic or campus events.
+* Student clubs, event organizers, and faculty coordinators.
+
+## Benefits
+* **Fast Registration:** Students can register in seconds from any device without paperwork.
+* **Clear Tracking:** Organizers get real-time registration and attendance records.
+* **Fewer Errors:** Reduces duplicate sign-ups and missed event updates.
